@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10263b">
+  <meta name="description" content="Herramientas gratuitas para impresión 3D: calcula holguras, ajustes y dimensiones para diseñar piezas que encajen mejor.">
+  <meta name="keywords" content="impresión 3D, calculadora holguras, tolerancias impresión 3D, ajustes piezas 3D, calibración impresora 3D">
+  <title>ImprimeRentable | Herramientas prácticas para impresión 3D</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="ImprimeRentable, inicio">
+        <img src="assets/logo.svg" alt="" width="46" height="46">
+        <span class="brand-copy"><strong>Imprime<span>Rentable</span></strong><small>HERRAMIENTAS PARA IMPRESIÓN 3D</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#herramientas">Herramientas</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#guias">Guías</a>
+        <a class="nav-cta" href="#calculadora">Probar calculadora <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> HERRAMIENTAS GRATUITAS · SIN REGISTRO</div>
+          <h1>Diseña mejor.<br><span>Imprime con precisión.</span></h1>
+          <p class="hero-lead">Calculadoras y recursos prácticos para entender tus impresiones 3D, ajustar tus piezas y tomar mejores decisiones en cada proyecto.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#calculadora">Probar calculadora <span aria-hidden="true">→</span></a>
+            <a class="button button-ghost" href="#herramientas">Explorar herramientas</a>
+          </div>
+          <div class="hero-proof"><span class="proof-icon">✓</span> Cálculos en tu navegador <span class="proof-separator">·</span> Unidades en milímetros</div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustración de una impresora 3D">
+          <div class="visual-glow"></div>
+          <div class="visual-card visual-card-top"><span class="mini-dot"></span> DISEÑO · AJUSTE · FABRICACIÓN</div>
+          <img class="printer-illustration" src="assets/printer.svg" alt="Ilustración técnica de una impresora 3D fabricando una pieza" width="520" height="430">
+          <div class="visual-card visual-card-bottom"><span class="metric-icon">⌁</span><span><strong>Precisión paso a paso</strong><small>Calcula · Comprueba · Ajusta</small></span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>PARA MAKERS, ESTUDIANTES Y PEQUEÑOS TALLERES</span><span class="hero-line"></span><span>VERSIÓN 1.0</span></div>
+    </section>
+
+    <section class="section tools-section" id="herramientas">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow eyebrow-dark">CENTRO DE HERRAMIENTAS</div><h2>Lo que necesitas,<br><span>sin complicaciones.</span></h2></div>
+          <p>Utilidades sencillas para resolver dudas habituales de diseño y fabricación aditiva. Empezamos por los ajustes entre piezas.</p>
+        </div>
+        <div class="tool-grid">
+          <a class="tool-card tool-card-featured" href="#calculadora">
+            <div class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h3m2 0h3m-8 3h8"/></svg></div>
+            <span class="tool-tag">DISPONIBLE AHORA</span><h3>Calculadora de holguras</h3><p>Calcula la dimensión objetivo de un agujero o alojamiento según el ajuste que buscas.</p><span class="card-link">Abrir herramienta <b>→</b></span>
+          </a>
+          <article class="tool-card tool-card-soon"><div class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M7 15l4-5 3 2 5-7"/></svg></div><span class="tool-tag tag-muted">PRÓXIMAMENTE</span><h3>Calculadora de costes</h3><p>Estima material, consumo eléctrico, tiempo y coste de fabricación de una pieza.</p><span class="card-link muted-link">En preparación <b>↗</b></span></article>
+          <article class="tool-card tool-card-soon"><div class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14M8 4v6m8 1v6m-5-2v5"/></svg></div><span class="tool-tag tag-muted">PRÓXIMAMENTE</span><h3>Conversor de unidades</h3><p>Convierte medidas habituales para trabajar con diseños y modelos 3D.</p><span class="card-link muted-link">En preparación <b>↗</b></span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator-section" id="calculadora">
+      <div class="container calculator-layout">
+        <div class="calculator-intro">
+          <div class="eyebrow"><span class="status-dot"></span> HERRAMIENTA 01</div>
+          <h2>Calculadora de<br><span>holguras y ajustes.</span></h2>
+          <p>Define cuánto espacio quieres dejar entre dos piezas. Obtendrás las dimensiones objetivo para preparar tu diseño y realizar una prueba de encaje.</p>
+          <div class="intro-note"><span class="note-icon">i</span><p><strong>Un punto de partida, no una garantía.</strong> La tolerancia real depende de la impresora, el material, la orientación, la calibración y los parámetros de impresión.</p></div>
+          <div class="calculator-specs"><span>✓ Unidades en mm</span><span>✓ Resultado inmediato</span><span>✓ Sin enviar datos</span></div>
+        </div>
+        <div class="calculator-panel">
+          <div class="panel-header"><div><span class="panel-kicker">CALCULADORA</span><h3>Configura tu ajuste</h3></div><span class="panel-number">01 / 01</span></div>
+          <form id="clearanceForm" novalidate>
+            <div class="field-group">
+              <label for="nominal">Dimensión nominal de referencia <span class="unit">mm</span></label>
+              <div class="input-wrap"><input id="nominal" name="nominal" type="number" min="0.1" max="1000" step="0.01" value="10" inputmode="decimal" required><span class="input-suffix">mm</span></div>
+              <small>Medida nominal que quieres mantener fija: eje o agujero, según la selección siguiente.</small>
+            </div>
+            <div class="field-group">
+              <label for="fitType">Tipo de ajuste</label>
+              <select id="fitType" name="fitType">
+                <option value="sliding">Deslizante — movimiento suave</option>
+                <option value="normal" selected>Libre — encaje con holgura</option>
+                <option value="snug">Ajustado — poca holgura</option>
+                <option value="press">Interferencia — encaje a presión</option>
+                <option value="custom">Personalizado</option>
+              </select>
+            </div>
+            <div class="field-group" id="clearanceGroup">
+              <div class="label-row"><label for="clearance">Holgura por lado</label><output id="clearanceOutput" for="clearance">0,20 mm</output></div>
+              <input class="range-input" id="clearance" name="clearance" type="range" min="0" max="0.8" step="0.01" value="0.20">
+              <div class="range-scale"><span>0 mm</span><span>0,80 mm</span></div>
+              <small>Espacio radial/lateral entre cada lado de las piezas. La holgura diametral será el doble.</small>
+            </div>
+            <div class="field-group hidden" id="interferenceGroup">
+              <div class="label-row"><label for="interference">Interferencia por lado</label><output id="interferenceOutput" for="interference">0,10 mm</output></div>
+              <input class="range-input" id="interference" name="interference" type="range" min="0.01" max="0.5" step="0.01" value="0.10">
+              <div class="range-scale"><span>0,01 mm</span><span>0,50 mm</span></div>
+              <small>Reducción por lado respecto a la dimensión nominal. Requiere validar el material y el método de montaje.</small>
+            </div>
+            <div class="field-group">
+              <label for="reference">¿Qué dimensión quieres mantener nominal?</label>
+              <select id="reference" name="reference"><option value="hole" selected>Agujero / alojamiento (calcular eje)</option><option value="shaft">Eje / pieza insertada (calcular agujero)</option></select>
+            </div>
+            <div class="form-error" id="formError" role="alert" aria-live="polite"></div>
+            <button class="button button-primary calculate-button" type="submit">Calcular dimensiones <span aria-hidden="true">→</span></button>
+          </form>
+          <div class="result-panel" id="resultPanel" aria-live="polite" aria-atomic="true">
+            <div class="result-topline"><span class="result-check">✓</span><span>DIMENSIONES OBJETIVO</span><span class="result-fit" id="resultFit">Ajuste libre</span></div>
+            <div class="result-main"><div><small>Diámetro del agujero</small><strong id="holeResult">10,40 <em>mm</em></strong></div><div><small>Diámetro del eje</small><strong id="shaftResult">10,00 <em>mm</em></strong></div></div>
+            <div class="result-summary" id="resultSummary">Holgura diametral objetivo: 0,40 mm (0,20 mm por lado).</div>
+            <button type="button" class="copy-button" id="copyResult">Copiar resultados <span aria-hidden="true">▣</span></button>
+          </div>
+          <p class="panel-footnote">Los valores son geométricos teóricos. Realiza una probeta de prueba antes de fabricar la pieza definitiva.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-section" id="como-funciona">
+      <div class="container">
+        <div class="section-heading compact-heading"><div><div class="eyebrow eyebrow-dark">CÓMO FUNCIONA</div><h2>Del diseño al encaje<br><span>en tres pasos.</span></h2></div><p>Usa el cálculo como referencia y valida el resultado con una pequeña prueba en tu propia impresora.</p></div>
+        <div class="steps-grid">
+          <article class="step"><span class="step-number">01</span><div class="step-icon">⌗</div><h3>Introduce la medida</h3><p>Escribe la dimensión nominal de la pieza que quieres encajar.</p></article>
+          <article class="step"><span class="step-number">02</span><div class="step-icon">◈</div><h3>Elige el ajuste</h3><p>Selecciona el comportamiento deseado o ajusta la holgura manualmente.</p></article>
+          <article class="step"><span class="step-number">03</span><div class="step-icon">✓</div><h3>Prueba e itera</h3><p>Comprueba una probeta, mide el resultado y afina tu diseño.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="guides-section" id="guias">
+      <div class="container guides-inner">
+        <div><div class="eyebrow"><span class="status-dot"></span> APRENDE Y MEJORA</div><h2>La precisión también<br><span>se aprende.</span></h2><p>Estamos preparando guías sencillas sobre tolerancias, materiales y soluciones para piezas funcionales.</p></div>
+        <div class="guide-list">
+          <article><span class="guide-index">01</span><div><span class="guide-label">TOLERANCIAS</span><h3>¿Por qué las piezas impresas no encajan?</h3><p>Dimensiones, contracción y calibración.</p></div><span class="guide-status">EN PREPARACIÓN</span></article>
+          <article><span class="guide-index">02</span><div><span class="guide-label">DISEÑO FUNCIONAL</span><h3>Cómo diseñar un encaje entre dos piezas</h3><p>Holguras, pruebas y ajustes.</p></div><span class="guide-status">EN PREPARACIÓN</span></article>
+          <article><span class="guide-index">03</span><div><span class="guide-label">MATERIALES</span><h3>PLA o PETG: ¿cuál elegir?</h3><p>Características y usos habituales.</p></div><span class="guide-status">EN PREPARACIÓN</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta"><div class="container final-cta-inner"><div><div class="eyebrow"><span class="status-dot"></span> IMPRIME CON CRITERIO</div><h2>Tu próximo proyecto<br>empieza con una buena medida.</h2></div><a class="button button-light" href="#calculadora">Calcular holgura <span aria-hidden="true">→</span></a></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand footer-brand" href="#inicio"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-copy"><strong>Imprime<span>Rentable</span></strong><small>HERRAMIENTAS PARA IMPRESIÓN 3D</small></span></a><p>Recursos prácticos para diseñar, ajustar y fabricar mejor.</p><div class="footer-links"><a href="#herramientas">Herramientas</a><a href="#guias">Guías</a><a href="#calculadora">Calculadora</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> ImprimeRentable. Proyecto independiente.</span><span>Hecho para la comunidad maker.</span></div>
+  </footer>
+</body>
+</html>
